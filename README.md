@@ -1,4 +1,4 @@
-# MIDI Foundry
+# MIDI Foundry — Where sound, data, and music converge.
 
 A native, offline macOS laboratory for turning sound and data into music and exploring MIDI interference. MIDI Foundry unifies Melograph 1.7.0 and Glyphone 1.12.2 in a single Swift application with three workspaces.
 
